@@ -2,6 +2,8 @@
 
 Static MaxPC managed-services brochure. The public pages are `index.html` and `maxpcbrochure.html`. Keep the MaxPC brand colors already used on those pages.
 
+- Keep `graphify-out/graph.json` in git; ignore the rest of `graphify-out/`.
+
 ## Shared playbook
 
 For UI, Unraid, Docker, and release work that isn't specific to this app, consult the private central reference: https://github.com/vyazovich/build-playbook
